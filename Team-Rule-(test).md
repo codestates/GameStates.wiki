@@ -4,11 +4,6 @@
 
 ***
 
-## Camel-case
-ex) clientLogin
-
-***
-
 ## Commit Message
 - git add . 사용을 금지합니다. 반드시 git add 파일명, commit 메시지 세분화를 부탁 드립니다.
 
@@ -16,3 +11,33 @@ ex) clientLogin
 
 ## Lint 규칙
 - var는 사용하지 않습니다.
+- 변수명은 camelCase를 사용합니다. ex) adminLogin
+- 파일명은 PascalCase를 사용합니다. ex) AdminLogout
+
+***
+
+## Branch Name Format (깔끔하게 정리하기)
+main: 가장 최신 배포된 버전 
+dev: Release 계획에 따라 main 전 단계
+feature: dev에 merge, naming? -> feature/이슈번호-이름 ex) feature/1-branch-name
+hotfix: main에 병합
+
+![BNF](https://user-images.githubusercontent.com/75208878/161593376-da9b36bb-2c0d-48e6-8f43-6da528bbcad6.jpeg)
+
+***
+
+## Pull Request Format
+* 줄바꿈과 같은 사소한 변경사항도 반드리 리뷰를 체크하고, comment를 작성합니다.
+
+* 작업 중, PR 필요한 경우 팀원에게 리뷰 요청을 부탁 드립니다.
+
+* PR 작성 예시
+```
+[Client] / feature/1-branch-name to hotfix / edit: Change row Line 55 to 57
+```
+
+```
+[Server] / feature/2-branch-name to hotfix / edit: Login Function Line 5
+```
+
+
