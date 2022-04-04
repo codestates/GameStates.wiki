@@ -1,13 +1,9 @@
 ## Member
-(수정 예정)
-<summary> 김도형 </summary>
-<div markdown="1">
+> 김도형 <br/>
 GitHub: kdobro92 <br/>
 Position: Front-End <br/>
-Stack: React <br/>
+Stack: React, etc.. <br/>
 Contribution: Sample-Data <br/>
-</div>
-
 
 > 김세현 <br/>
 GitHub: tpgus <br/>
