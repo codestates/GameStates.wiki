@@ -5,6 +5,18 @@
 
 ***
 
+## Version Rule
+- Node (v16.14.2)
+- NPM (8.5.0)
+
+***
+
+## Camel-case
+ex) clientLogin
+
+
+***
+
 
 🎉 Commit Message: git add 파일명, commit 메시지 세분화 (git add . 사용 금지)
 🎉 Branch name: 기능별 Branch 생성
