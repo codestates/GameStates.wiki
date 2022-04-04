@@ -40,6 +40,68 @@ Merge, conflict 문제 제거 후 feature Branch 삭제하기
 
 .env 수정 시 반드시 공유
 
+💡 Commit Message Rule
+동명사X 관사X 명사O
+부정문 Don't 사용
+줄 바꿈을 통해서 제목과 본문을 구분
+제목에 대문자를 사용
+제목을 마침표 사용 X
+제목에 명령법(imperative mood) 사용
+오타 수정 = Fix typo
 
+(수정 예정)
 
+⌨️ Type Commit
+Type	Description	Note
+FIX	올바르지 않은 동작을 수정	
+ADD	코드나 테스트, 예제, 문서 등의 추가	
+REMOVE	코드의 삭제	
+USE	특별히 무언가를 사용해 구현	
+REFACTOR	전면 수정	
+SIMPLIFY	복잡한 코드를 단순화	
+UPDATE	개정이나 버전 업데이트	Fix와는 달리 Update는 잘못된 것을 바로잡는 것이 아님
+IMPROVE	호환성, 테스트 커버리지, 성능, 검증 기능, 접근성 등 향상	
+MAKE	기존 동작의 변경	
+IMPLEMENT	코드가 추가된 정도보다 더 주목할 만한 구현체를 완성	Add에 비해 더 큰 단위의 코드 추가에 사용
+REVISE	문서의 개정	
+CORRECT	문법의 오류나 타입의 변경, 이름 변경	
+ENSURE	무엇이 확실하게 보장받는다는 것을 명시	
+PREVENT	특정한 처리를 못하게 방지	
+AVOID	특정한 처리를 못하게 회피	‘Prevent’는 못하게 막지만, ‘Avoid’는 회피
+MOVE	코드의 이동	
+RENAME	이름 변경	
+ALLOW	허용 표현	
+VERIFY	검증 코드	
+SET	변수 값을 변경하는 등의 작은 수정	
+PASS	파라메터를 넘기는 처리	
 
+## Module versions
+npm (x.x.x?)
+node (x.x.x?)
+
+## Code Style
+Prettier (sample)
+```
+{
+  "tabWidth": 2,
+  "endOfLine": "lf",
+  "arrowParens": "avoid",
+  "singleQuote": true,
+  "semi": true,
+  "trailingComma": "all",
+  "printWidth": 80
+}
+```
+
+📂 File Structure (기능별)
+```
+.
+├── signup
+|   ├── index.js
+|   ├── signup.js
+|   └── signup.test.js
+├── profile
+|   ├── index.js
+|   ├── profile.js
+|   └── profile.test.js
+```
