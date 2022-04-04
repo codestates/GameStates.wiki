@@ -1,5 +1,6 @@
 ## Member
-<summary> > 김도형 </summary>
+
+<summary> 김도형 </summary>
 <div markdown="1">
 GitHub: kdobro92 <br/>
 Position: Front-End <br/>
