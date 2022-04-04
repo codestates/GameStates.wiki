@@ -3,25 +3,25 @@
 GitHub: kdobro92 <br/>
 Position: Front-End <br/>
 Stack: React, etc.. <br/>
-Contribution: Sample-Data <br/>
+Worklog: Sample-Data <br/>
 
 > 김세현 (팀원) <br/>
 GitHub: tpgus <br/>
 Position: Back-End <br/>
 Stack: NodeJs, MySQL, Sequelize, etc.. <br/>
-Contribution: Sample-Data <br/>
+Worklog: Sample-Data <br/>
 
 > 김유정 (팀원) <br/>
 GitHub: choboeyo <br/>
 Position: Front-End <br/>
 Stack: React <br/>
-Contribution: Sample-Data <br/>
+Worklog: Sample-Data <br/>
 
 > 이국진 (팀장) <br/>
 GitHub: cptkuk91 <br/>
 Position: Back-End <br/>
 Stack: NodeJs, MySQL, etc.. <br/>
-Contribution: Sample-Data <br/>
+Worklog: Sample-Data <br/>
 
 ***
 
