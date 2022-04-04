@@ -12,6 +12,7 @@ User가 활용할 수 있는 게시판, 앨범
 ***
 
 
+
 ## Requirements
 
 ## DB Schema
@@ -19,20 +20,17 @@ User가 활용할 수 있는 게시판, 앨범
 ## etc..
 
 
-## Version Rule
-- Node (v16.14.2)
-- NPM (8.5.0)
-
-***
-
-## Camel-case
-ex) clientLogin
 
 
 ***
 
 
-🎉 Commit Message: git add 파일명, commit 메시지 세분화 (git add . 사용 금지)
+
+
+***
+
+
+
 🎉 Branch name: 기능별 Branch 생성
 🎉 Code Convention: (추천 -> 특정 prettier 사용하기)
 
