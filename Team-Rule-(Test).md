@@ -7,7 +7,10 @@
 
 
 Project Schedule (Dev)
-(수정 예정)
+휴식 시간: 담탐 1시간에 10분씩
+
+평일
+
 시간	일정 내용	세부
 09:00	standup	전 날 추가 작업한 부분, 그 날 할 일 공유
 09:30	develop	
@@ -19,7 +22,8 @@ Project Schedule (Dev)
 18:00	dinner	
 19:00	develop	
 
-주말 
+주말 (토, 일)
+
 13:00 -- ?? 까지 진행
 
 ***
@@ -76,8 +80,8 @@ SET	변수 값을 변경하는 등의 작은 수정
 PASS	파라메터를 넘기는 처리	
 
 ## Module versions
-npm (x.x.x?)
-node (x.x.x?)
+NPM Version (8.5.0)
+Node (16.14.2)
 
 ## Code Style
 Prettier (sample)
