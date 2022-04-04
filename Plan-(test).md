@@ -1,5 +1,0 @@
-## Requirements
-
-## DB Schema
-
-## etc..
