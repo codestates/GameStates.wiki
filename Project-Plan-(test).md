@@ -68,25 +68,7 @@ miro 또는 figma를 사용해서 페이지별 기획해보기 (반드시 백엔
 ***
 
 
-Project Schedule (Dev)
-휴식 시간: 담탐 1시간에 10분씩
 
-평일
-
-시간	일정 내용	세부
-09:00	standup	전 날 추가 작업한 부분, 그 날 할 일 공유
-09:30	develop	
-12:00	lunch	
-13:00	meeting	오전 이슈, 팔로업
-13:30	develop	
-17:00	devlog	각자 issue card 작성
-17:00	code review	devlog 기반 공유
-18:00	dinner	
-19:00	develop	
-
-주말 (토, 일)
-
-13:00 -- ?? 까지 진행
 
 ***
 
