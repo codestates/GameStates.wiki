@@ -9,14 +9,14 @@
 
 ***
 
-## Lint 규칙
+## Lint Rule
 - var는 사용하지 않습니다.
 - 변수명은 camelCase를 사용합니다. ex) adminLogin
 - 파일명은 PascalCase를 사용합니다. ex) AdminLogout
 
 ***
 
-## Branch Name Format (깔끔하게 정리하기)
+## Branch Name Rule
 main: 가장 최신 배포된 버전 
 dev: Release 계획에 따라 main 전 단계
 feature: dev에 merge, naming? -> feature/이슈번호-이름 ex) feature/1-branch-name
@@ -26,7 +26,7 @@ hotfix: main에 병합
 
 ***
 
-## Pull Request Format
+## Pull Request Rule
 * 줄바꿈과 같은 사소한 변경사항도 반드리 리뷰를 체크하고, comment를 작성합니다.
 
 * 작업 중, PR 필요한 경우 팀원에게 리뷰 요청을 부탁 드립니다.
