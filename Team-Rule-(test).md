@@ -24,6 +24,19 @@ Project Schedule (Dev)
 - 변수명은 camelCase를 사용합니다. ex) adminLogin
 - 파일명은 PascalCase를 사용합니다. ex) AdminLogout
 
+Prettier (sample)
+```
+{
+  "tabWidth": 2,
+  "endOfLine": "lf",
+  "arrowParens": "avoid",
+  "singleQuote": true,
+  "semi": true,
+  "trailingComma": "all",
+  "printWidth": 80
+}
+```
+
 ***
 
 ## Branch Name Rule
