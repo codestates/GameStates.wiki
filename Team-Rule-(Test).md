@@ -1,3 +1,11 @@
+## Team Rule
+- 못한다고 나무라지않고 친절하게 알려주기... 못된말하지않기,,,, 예쁜말 고운말,,바른말만,,,,⭐️⭐️⭐️인성조심~!!
+
+- 어려움에 부딪히면 즉각적으로 디스코드 채널에 올려서 같이 고민해보자,, 
+
+***
+
+
 🎉 Commit Message: git add 파일명, commit 메시지 세분화 (git add . 사용 금지)
 🎉 Branch name: 기능별 Branch 생성
 🎉 Code Convention: (추천 -> 특정 prettier 사용하기)
