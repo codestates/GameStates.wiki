@@ -34,6 +34,11 @@ ex) 올바른 예
 
 ***
 
+## Prototype
+![image](https://user-images.githubusercontent.com/75208878/161596842-1a0791c7-ae71-48ba-97c8-39b6b0d40cb2.png)
+
+***
+
 ## Wireframe
 miro 또는 figma를 사용해서 페이지별 기획해보기 (반드시 백엔드도 함께해야합니다.)
 금일 miro 또는 figma 뭘로 할지 협의해서 정하기
@@ -46,100 +51,33 @@ miro 또는 figma를 사용해서 페이지별 기획해보기 (반드시 백엔
 ***
 
 ## DB Schema
+dbdiagram, Dbeaver 스키마 작성하기 (협의 후 결정)
 
-## etc..
-
-
-
+NoSQL 또는 SQL 선택하기 (협의 후 선택 -> NoSQL 사용 시 명확한 이유 및 MongoDB를 사용할 경우 추천 툴이 아닌 별도의 Schema 작성을 해야하기 때문에 개인적으로 SQL (MySQL 희망..) -> NoSQL 사용 시 명확한 이유... 는 코드스테이츠에서 그렇게 하라고 함
 
 ***
 
+## API
+구체적으로 설명하기
+ex) http://gamestates.com/login
+ex) http://gamestates.com/logout
 
+200, 404, 500 등 
+status code 참고 사이트: https://blog.restcase.com/5-basic-rest-api-design-guidelines/
 
+***
+## Architectural Diagram
+시스템이 전체적으로 어떤 흐름을 갖는지 보여줘야 합니다. 한눈에 전체 서비스를 설명할 수 있도록..
+
+cloudcraft 활용하기
 
 ***
 
+## Deploy
+Client: S3
+Server: EC2
+Database: RDS
 
-
-🎉 Branch name: 기능별 Branch 생성
-🎉 Code Convention: (추천 -> 특정 prettier 사용하기)
-
-
-***
-
-
-
-
-***
-
-🎯 Issue Sharing Guide
-도움이 필요한 경우, Discord 질문 업로드, 망설이지 말고 질문하기
-
-❗️ Git Rule
-반드시 Branch에서 작업하기
-
-master/main push 금지, Pull request 활용하기
-
-Pull Request 시 conflict 문제 해결하기
-
-Merge, conflict 문제 제거 후 feature Branch 삭제하기
-
-.gitignore 사용하기
-
-.env 수정 시 반드시 공유
-
-💡 Commit Message Rule
-동명사X 관사X 명사O
-부정문 Don't 사용
-줄 바꿈을 통해서 제목과 본문을 구분
-제목에 대문자를 사용
-제목을 마침표 사용 X
-제목에 명령법(imperative mood) 사용
-오타 수정 = Fix typo
-
-(수정 예정)
-
-⌨️ Type Commit
-Type	Description	Note
-FIX	올바르지 않은 동작을 수정	
-ADD	코드나 테스트, 예제, 문서 등의 추가	
-REMOVE	코드의 삭제	
-USE	특별히 무언가를 사용해 구현	
-REFACTOR	전면 수정	
-SIMPLIFY	복잡한 코드를 단순화	
-UPDATE	개정이나 버전 업데이트	Fix와는 달리 Update는 잘못된 것을 바로잡는 것이 아님
-IMPROVE	호환성, 테스트 커버리지, 성능, 검증 기능, 접근성 등 향상	
-MAKE	기존 동작의 변경	
-IMPLEMENT	코드가 추가된 정도보다 더 주목할 만한 구현체를 완성	Add에 비해 더 큰 단위의 코드 추가에 사용
-REVISE	문서의 개정	
-CORRECT	문법의 오류나 타입의 변경, 이름 변경	
-ENSURE	무엇이 확실하게 보장받는다는 것을 명시	
-PREVENT	특정한 처리를 못하게 방지	
-AVOID	특정한 처리를 못하게 회피	‘Prevent’는 못하게 막지만, ‘Avoid’는 회피
-MOVE	코드의 이동	
-RENAME	이름 변경	
-ALLOW	허용 표현	
-VERIFY	검증 코드	
-SET	변수 값을 변경하는 등의 작은 수정	
-PASS	파라메터를 넘기는 처리	
-
-## Module versions
-NPM Version (8.5.0)
-Node (16.14.2)
-
-## Code Style
-Prettier (sample)
-```
-{
-  "tabWidth": 2,
-  "endOfLine": "lf",
-  "arrowParens": "avoid",
-  "singleQuote": true,
-  "semi": true,
-  "trailingComma": "all",
-  "printWidth": 80
-}
-```
 
 📂 File Structure (기능별)
 ```
