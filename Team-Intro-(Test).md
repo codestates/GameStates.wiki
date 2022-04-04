@@ -1,10 +1,12 @@
 ## Member
-(MarkDown 접기/펼치기 적용 예정)
-> 김도형 <br/>
+<summary> > 김도형 </summary>
+<div markdown="1">
 GitHub: kdobro92 <br/>
 Position: Front-End <br/>
 Stack: React <br/>
 Contribution: Sample-Data <br/>
+</div>
+
 
 > 김세현 <br/>
 GitHub: tpgus <br/>
