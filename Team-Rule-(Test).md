@@ -29,3 +29,17 @@ Project Schedule (Dev)
 
 ❗️ Git Rule
 반드시 Branch에서 작업하기
+
+master/main push 금지, Pull request 활용하기
+
+Pull Request 시 conflict 문제 해결하기
+
+Merge, conflict 문제 제거 후 feature Branch 삭제하기
+
+.gitignore 사용하기
+
+.env 수정 시 반드시 공유
+
+
+
+
