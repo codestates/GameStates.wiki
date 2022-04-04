@@ -71,6 +71,9 @@ status code 참고 사이트: https://blog.restcase.com/5-basic-rest-api-design-
 
 cloudcraft 활용하기
 
+![awschecklist1-1024x576](https://user-images.githubusercontent.com/75208878/161597642-34ef95ec-51f4-416f-a331-c83f3dd9fd4c.png)
+
+
 ***
 
 ## Deploy
