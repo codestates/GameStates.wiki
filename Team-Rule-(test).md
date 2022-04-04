@@ -1,3 +1,11 @@
+## Time Rule
+Project Schedule (Dev)
+휴식 시간: 담탐 1시간에 10분씩
+
+주말 (토, 일) 13:00 -- ?? 까지 진행
+
+***
+
 ## Version Rule
 - Node (v16.14.2)
 - NPM (8.5.0)
