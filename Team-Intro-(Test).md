@@ -1,27 +1,27 @@
 ## Member
-> 김도형
-GitHub: kdobro92
-Position: Front-End
-Stack: React
-Contribution: Sample-Data
+> 김도형 <br/>
+GitHub: kdobro92 <br/>
+Position: Front-End <br/>
+Stack: React <br/>
+Contribution: Sample-Data <br/>
 
-> 김세현
-GitHub: tpgus
-Position: Back-End
-Stack: NodeJs, MySQL, Sequelize, etc..
-Contribution: Sample-Data
+> 김세현 <br/>
+GitHub: tpgus <br/>
+Position: Back-End <br/>
+Stack: NodeJs, MySQL, Sequelize, etc.. <br/>
+Contribution: Sample-Data <br/>
 
-> 김유정
-GitHub: choboeyo
-Position: Front-End
-Stack: React
-Contribution: Sample-Data
+> 김유정 <br/>
+GitHub: choboeyo <br/>
+Position: Front-End <br/>
+Stack: React <br/>
+Contribution: Sample-Data <br/>
 
-> 이국진
-GitHub: cptkuk91
-Position: Back-End
-Stack: NodeJs, MySQL, etc..
-Contribution: Sample-Data
+> 이국진 <br/>
+GitHub: cptkuk91 <br/>
+Position: Back-End <br/>
+Stack: NodeJs, MySQL, etc.. <br/>
+Contribution: Sample-Data <br/>
 
 ***
 
