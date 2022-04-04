@@ -1,5 +1,5 @@
 ## Member
-
+(수정 예정)
 <summary> 김도형 </summary>
 <div markdown="1">
 GitHub: kdobro92 <br/>
