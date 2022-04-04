@@ -78,16 +78,3 @@ Client: S3
 Server: EC2
 Database: RDS
 
-
-📂 File Structure (기능별)
-```
-.
-├── signup
-|   ├── index.js
-|   ├── signup.js
-|   └── signup.test.js
-├── profile
-|   ├── index.js
-|   ├── profile.js
-|   └── profile.test.js
-```
