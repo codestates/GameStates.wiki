@@ -37,6 +37,20 @@ Prettier (sample)
 }
 ```
 
+과연 File Structure가 Lint에 포함될지? 팀원들과 상의 후 별도의 카테고리 구성하기
+📂 File Structure (기능별)
+```
+.
+├── signup
+|   ├── index.js
+|   ├── signup.js
+|   └── signup.test.js
+├── profile
+|   ├── index.js
+|   ├── profile.js
+|   └── profile.test.js
+```
+
 ***
 
 ## Branch Name Rule
