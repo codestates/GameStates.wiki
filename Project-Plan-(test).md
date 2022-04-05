@@ -55,7 +55,7 @@ API를 활용한 Data 불러오기
 ***
 
 ## DB Schema
-![image](https://user-images.githubusercontent.com/75208878/161681545-fb8eb991-32f3-4cb8-bb42-207f42a39770.png)
+![스크린샷, 2022-04-05 14-34-18](https://user-images.githubusercontent.com/43470398/161691818-c7165943-c43e-48f7-94ea-7bd1dff869b9.png)
 
 ***
 
