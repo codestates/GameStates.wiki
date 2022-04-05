@@ -13,6 +13,7 @@ Yes, [Inven](https://www.inven.co.kr/) 이라는 Game Community가 존재하고 
   - 게시판: 회원이 직접 글을 작성할 수 있는 공간 <br/>
 
 * 프로젝트의 개성 또는 유사 서비스보다의 강점 <br/>
+  - 부드러운 화면 전환을 통해 보다 더 나은 사용자 경험을 제공할 수 있다.
   - Virtual Dom
   - Component 단위 작성
 
