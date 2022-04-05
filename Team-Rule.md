@@ -23,14 +23,20 @@
 
 ***
 
-## Commit Message
+## Commit Message Rule
 - git add . 사용을 금지합니다. 반드시 git add 파일명, commit 메시지 세분화를 부탁 드립니다.
+- 전면 수정, 버전 변경, 이동, 이름 변경은 반드시 팀원과 협의 부탁 드립니다
 
-```
-추가: 내용?
-수정: 내용?
-삭제: 내용?
-```
+Type | Description | Alert
+----- | ----- | -----
+수정 | [Client/Server] 수정: 설명 | -----
+추가 | [Client/Server] 추가: 설명 | -----
+삭제 | [Client/Server] 삭제: 설명 | -----
+단순화 | [Client/Server] 단순화: 설명 | -----
+전면 수정 | [Client/Server] 전면 수정: 설명 | 반드시 팀원과 상의
+버전 변경 | [Client/Server] 버전 변경: 설명 | 반드시 팀원과 상의
+이동 | [Client/Server] 이동: 설명 | 반드시 팀원과 상의
+이름 변경 | [Client/Server] 이름 변경: 설명 | 반드시 팀원과 상의
 
 ***
 
@@ -84,29 +90,26 @@ module.exports = {
 ***
 
 ## Branch Name Rule
-main: 가장 최신 배포된 버전 (main 절대 push 금지) <br/>
-hotfix: main에 병합 <br/>
-dev: Release 계획에 따라 main 전 단계 <br/>
-feature: dev에 merge, naming? -> feature/이슈번호-이름 ex) feature/1-branch-name <br/>
+Type | Description | Alert
+----- | ----- | -----
+main| main | 가장 최신의 배포된 버전
+dev| dev | Release 계획에 따라 기본 브랜치로 지정합니다.
+feature | feature/이슈번호-이름 | dev 병합 전 사용하기
+hotfix | hotfix/이슈번호 | 메인 병합에 사용, merge 전 반드시 팀원과 협의하기
 
 ![BNF](https://user-images.githubusercontent.com/75208878/161593376-da9b36bb-2c0d-48e6-8f43-6da528bbcad6.jpeg)
 
 ***
 
 ## Pull Request Rule <br/>
-* Pull Request Time: 17:50 <br/>
+* 불필요한 PR 금지, PR Time: 21:00 <br/>
 
-* 줄바꿈과 같은 사소한 변경사항도 반드리 리뷰를 체크하고, comment를 작성합니다. <br/>
+* 줄바꿈과 같은 사소한 변경사항도 반드리 리뷰를 체크하고, comment를 작성 <br/>
 
 * 작업 중, PR 필요한 경우 팀원에게 리뷰 요청을 부탁 드립니다. <br/>
 
 * PR 작성 예시
 ```
 [Client] / feature/1-branch-name to hotfix / 수정: 55번 줄 부터 57번 줄
-```
-
-```
 [Server] / feature/2-branch-name to hotfix / 수정: 로그인 함수 수정
 ```
-
-
