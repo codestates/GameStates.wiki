@@ -59,8 +59,7 @@ module.exports = {
 };
 ```
 
-과연 File Structure가 Lint에 포함될지? 팀원들과 상의 후 별도의 카테고리 구성하기
-📂 File Structure (기능별)
+📂 File Structure (나중에..)
 ```
 .
 ├── signup
