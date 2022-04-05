@@ -40,6 +40,8 @@ Yes, Inven 이라는 Game Community가 존재하고 있으며, 현재 html, css,
 ### Advanced
 ```
 API를 활용한 Data 불러오기
+```
+```
 조회수에 따른 인기 게시글 정렬
 ```
 ### Nightmare
