@@ -3,7 +3,7 @@
 GitHub: kdobro92 <br/>
 Position: Front-End <br/>
 Stack: React, etc.. <br/>
-Worklog: figma를 활용한 wireframe 작성 <br/>
+Worklog: figma를 활용한 Wireframe 작성 <br/>
 
 > 김세현 (팀원) <br/>
 GitHub: tpgus <br/>
