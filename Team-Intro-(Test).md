@@ -9,7 +9,7 @@ Worklog: figma를 활용한 Wireframe 작성 <br/>
 GitHub: tpgus <br/>
 Position: Back-End <br/>
 Stack: NodeJs, MySQL, Sequelize, etc.. <br/>
-Worklog: Sample-Data <br/>
+Worklog: Team Rule 작성 <br/>
 
 > 김유정 (팀원) <br/>
 GitHub: choboeyo <br/>
