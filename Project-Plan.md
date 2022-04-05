@@ -84,8 +84,8 @@ cloudcraft 활용하기
 
 ***
 
-## Deploy
-Client: S3
-Server: EC2
-Database: RDS
+## Deploy <br/>
+- Client: S3 <br/>
+- Server: EC2 <br/>
+- Database: RDS <br/>
 
