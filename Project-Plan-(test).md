@@ -63,9 +63,7 @@ ex) 올바른 예
 ***
 
 ## DB Schema
-dbdiagram, Dbeaver 스키마 작성하기 (협의 후 결정)
-
-NoSQL 또는 SQL 선택하기 (협의 후 선택 -> NoSQL 사용 시 명확한 이유 및 MongoDB를 사용할 경우 추천 툴이 아닌 별도의 Schema 작성을 해야하기 때문에 개인적으로 SQL (MySQL 희망..) -> NoSQL 사용 시 명확한 이유... 는 코드스테이츠에서 그렇게 하라고 함
+![image](https://user-images.githubusercontent.com/75208878/161681545-fb8eb991-32f3-4cb8-bb42-207f42a39770.png)
 
 ***
 
