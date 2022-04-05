@@ -74,19 +74,6 @@ module.exports = {
 };
 ```
 
-📂 File Structure (나중에..)
-```
-.
-├── signup
-|   ├── index.js
-|   ├── signup.js
-|   └── signup.test.js
-├── profile
-|   ├── index.js
-|   ├── profile.js
-|   └── profile.test.js
-```
-
 ***
 
 ## Branch Name Rule
