@@ -91,11 +91,11 @@ feature: dev에 merge, naming? -> feature/이슈번호-이름 ex) feature/1-bran
 
 * PR 작성 예시
 ```
-[Client] / feature/1-branch-name to hotfix / edit: Change row Line 55 to 57
+[Client] / feature/1-branch-name to hotfix / 수정: 55번 줄 부터 57번 줄
 ```
 
 ```
-[Server] / feature/2-branch-name to hotfix / edit: Login Function Line 5
+[Server] / feature/2-branch-name to hotfix / 수정: 로그인 함수 수정
 ```
 
 
