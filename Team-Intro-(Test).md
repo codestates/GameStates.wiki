@@ -15,7 +15,7 @@ Worklog: Sample-Data <br/>
 GitHub: choboeyo <br/>
 Position: Front-End <br/>
 Stack: React <br/>
-Worklog: Sample-Data <br/>
+Worklog: AI를 활용한 ProtoType 작성 <br/>
 
 > 이국진 (팀장) <br/>
 GitHub: cptkuk91 <br/>
