@@ -75,10 +75,6 @@ API를 활용한 Data 불러오기
 
 ***
 ## Architectural Diagram
-시스템이 전체적으로 어떤 흐름을 갖는지 보여줘야 합니다. 한눈에 전체 서비스를 설명할 수 있도록..
-
-cloudcraft 활용하기
-
 ![awschecklist1-1024x576](https://user-images.githubusercontent.com/75208878/161597642-34ef95ec-51f4-416f-a331-c83f3dd9fd4c.png)
 
 
