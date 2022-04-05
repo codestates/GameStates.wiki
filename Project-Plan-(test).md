@@ -12,7 +12,8 @@ Yes, Inven 이라는 Game Community가 존재하고 있으며, 현재 html, css,
 - 앨범 <br/>
 
 * 프로젝트의 개성 또는 유사 서비스보다의 강점 <br/>
-프론트 하는 분들에게 이야기 들어보기.. html, css만으로 충분히 멋진 사이트를 구성할 수 있지만, 효율적으로 유지 보수하고 주절주절..
+- Virtual Dom:
+- Component 단위 작성:
 
 ***
 
