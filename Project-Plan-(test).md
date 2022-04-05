@@ -49,7 +49,6 @@ ex) 올바른 예
 ```
 
 ### Advanced
-
 ### Nightmare
 
 ***
