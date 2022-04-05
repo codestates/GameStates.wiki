@@ -9,7 +9,6 @@ Yes, Inven 이라는 Game Community가 존재하고 있으며, 현재 html, css,
   - 회원가입 <br/>
   - 로그인 <br/>
   - 로그아웃 <br/>
-  - 구글 로그인<br/>
   - 마이페이지 <br/>
   - 게시판 <br/>
 
@@ -36,6 +35,9 @@ Yes, Inven 이라는 Game Community가 존재하고 있으며, 현재 html, css,
 ```
 ```
 게시판: User가 게임 정보 공유를 위함
+```
+```
+구글로그인: OAuth2.0을 활용한 구글 로그인
 ```
 
 ### Advanced
