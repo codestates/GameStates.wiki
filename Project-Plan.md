@@ -66,7 +66,7 @@ API를 활용한 Data 불러오기
 ![image](https://user-images.githubusercontent.com/75208878/161685465-ca3aa78f-78d0-48c5-ba90-05a3d9448e8c.png)
 ![image](https://user-images.githubusercontent.com/75208878/161685474-5e61c9f4-02c2-414b-ba9e-a3a6fcbe052a.png)
 ![image](https://user-images.githubusercontent.com/75208878/161685480-d58e78c5-22aa-4ccf-96e5-f928d7c05fde.png)
-![image](https://user-images.githubusercontent.com/75208878/161685488-df61bdfb-33bf-446b-b98c-371f52e6663b.png)
+![image](https://user-images.githubusercontent.com/75208878/161692074-97bb0362-9280-4a91-8c49-5973550e96c2.png)
 
 ***
 ## Architectural Diagram
