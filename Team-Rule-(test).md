@@ -30,7 +30,12 @@ Project Schedule (Dev)
 - 변수명은 camelCase를 사용합니다. ex) adminLogin
 - 파일명은 PascalCase를 사용합니다. ex) AdminLogout
 
-Prettier (sample)
+- ESLint
+```
+Test
+```
+
+- Prettier (sample)
 ```
 {
   "tabWidth": 2,
