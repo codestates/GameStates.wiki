@@ -1,1 +1,1 @@
-Welcome to the GameStates wiki!
+## **맞춤법, 들여쓰기는 정리 예정입니다.**
