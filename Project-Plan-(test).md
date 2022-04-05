@@ -68,12 +68,13 @@ ex) 올바른 예
 ***
 
 ## API
-구체적으로 설명하기
-ex) http://gamestates.com/login
-ex) http://gamestates.com/logout
-
-200, 404, 500 등 
-status code 참고 사이트: https://blog.restcase.com/5-basic-rest-api-design-guidelines/
+![image](https://user-images.githubusercontent.com/75208878/161685441-5ada4529-7f49-4a39-b39f-7f8758acd1fd.png)
+![image](https://user-images.githubusercontent.com/75208878/161685454-71486a2b-362e-462e-b42b-792587957b21.png)
+![image](https://user-images.githubusercontent.com/75208878/161685462-8d33a5a9-f666-4071-841d-5e057b5ea76a.png)
+![image](https://user-images.githubusercontent.com/75208878/161685465-ca3aa78f-78d0-48c5-ba90-05a3d9448e8c.png)
+![image](https://user-images.githubusercontent.com/75208878/161685474-5e61c9f4-02c2-414b-ba9e-a3a6fcbe052a.png)
+![image](https://user-images.githubusercontent.com/75208878/161685480-d58e78c5-22aa-4ccf-96e5-f928d7c05fde.png)
+![image](https://user-images.githubusercontent.com/75208878/161685488-df61bdfb-33bf-446b-b98c-371f52e6663b.png)
 
 ***
 ## Architectural Diagram
