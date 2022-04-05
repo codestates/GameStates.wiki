@@ -21,7 +21,7 @@ Worklog: AI를 활용한 ProtoType 작성 <br/>
 GitHub: cptkuk91 <br/>
 Position: Back-End <br/>
 Stack: NodeJs, MySQL, etc.. <br/>
-Worklog: Sample-Data <br/>
+Worklog: Wiki 작성 <br/>
 
 ***
 
