@@ -75,10 +75,10 @@ module.exports = {
 ***
 
 ## Branch Name Rule
-main: 가장 최신 배포된 버전 
+main: 가장 최신 배포된 버전 (main 절대 push 금지)
+hotfix: main에 병합
 dev: Release 계획에 따라 main 전 단계
 feature: dev에 merge, naming? -> feature/이슈번호-이름 ex) feature/1-branch-name
-hotfix: main에 병합
 
 ![BNF](https://user-images.githubusercontent.com/75208878/161593376-da9b36bb-2c0d-48e6-8f43-6da528bbcad6.jpeg)
 
