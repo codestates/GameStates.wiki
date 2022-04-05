@@ -17,6 +17,12 @@ Project Schedule (Dev)
 ## Commit Message
 - git add . 사용을 금지합니다. 반드시 git add 파일명, commit 메시지 세분화를 부탁 드립니다.
 
+```
+추가: 내용?
+수정: 내용?
+삭제: 내용?
+```
+
 ***
 
 ## Lint Rule
