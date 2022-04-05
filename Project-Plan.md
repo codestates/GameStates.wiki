@@ -9,6 +9,7 @@ Yes, Inven 이라는 Game Community가 존재하고 있으며, 현재 html, css,
   - 회원가입 <br/>
   - 로그인 <br/>
   - 로그아웃 <br/>
+  - 구글 로그인<br/>
   - 마이페이지 <br/>
   - 게시판 <br/>
 
