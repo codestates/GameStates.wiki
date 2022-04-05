@@ -6,15 +6,15 @@ Yes, Inven 이라는 Game Community가 존재하고 있으며, 현재 html, css,
 
 
 * 프로젝트에 핵심적으로 반영할 기능을 리스트업 <br/>
-- 회원가입 <br/>
-- 로그인 <br/>
-- 로그아웃 <br/>
-- 마이페이지 <br/>
-- 게시판 <br/>
+  - 회원가입 <br/>
+  - 로그인 <br/>
+  - 로그아웃 <br/>
+  - 마이페이지 <br/>
+  - 게시판 <br/>
 
 * 프로젝트의 개성 또는 유사 서비스보다의 강점 <br/>
-- Virtual Dom:
-- Component 단위 작성:
+  - Virtual Dom:
+  - Component 단위 작성:
 
 ***
 
