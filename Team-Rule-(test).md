@@ -32,20 +32,31 @@ Project Schedule (Dev)
 
 - ESLint
 ```
-Test
+module.exports = {
+  env: {
+    browser: true,
+    es6: true,
+    node: true,
+  },
+  extends:['airbnb','prettier/react', 'eslint:recommended','plugin:prettier/recommended'],
+  rules:{
+    'react/jsx-filename-extension': 
+    ['error', { 'extensions': [".js", ".jsx"] }],
+  }
+};
 ```
 
-- Prettier (sample)
+- Prettier
 ```
-{
-  "tabWidth": 2,
-  "endOfLine": "lf",
-  "arrowParens": "avoid",
-  "singleQuote": true,
-  "semi": true,
-  "trailingComma": "all",
-  "printWidth": 80
-}
+module.exports = {
+  singleQuote: true,
+  semi: true,
+  useTabs: true,
+  tabWidth: 2,
+  trailingComma: 'all',
+  printWidth: 80,
+  arrowParens: 'always',
+};
 ```
 
 과연 File Structure가 Lint에 포함될지? 팀원들과 상의 후 별도의 카테고리 구성하기
