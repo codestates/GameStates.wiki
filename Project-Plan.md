@@ -62,7 +62,6 @@ API를 활용한 Data 불러오기
 
 ## DB Schema
 ![스크린샷, 2022-04-05 14-34-18](https://user-images.githubusercontent.com/43470398/161691818-c7165943-c43e-48f7-94ea-7bd1dff869b9.png)
-
 ***
 
 ## API
