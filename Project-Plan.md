@@ -11,7 +11,7 @@ Yes, [Inven](https://www.inven.co.kr/) 이라는 Game Community가 존재하고 
 
 ***
 
-## Project Plan
+## About Project
 
 ### Bare minimum requirements
 ```
