@@ -62,7 +62,7 @@ API를 활용한 Data 불러오기
 ***
 
 ## DB Schema
-![GameStates (2)](https://user-images.githubusercontent.com/43470398/162101423-7dd35fed-694c-4b35-a554-89cc550b38f0.png)
+![GameStates (4)](https://user-images.githubusercontent.com/43470398/162340259-627a9474-4bd9-4406-9c54-190d378e0d8b.png)
 
 
 ***
