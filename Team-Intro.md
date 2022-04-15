@@ -4,7 +4,8 @@
   - Position: Front-End <br/>
   - Stack: JavaScript, React, CSS <br/>  
   - Worklog
-    - 회원 가입, 로그인, 로그아웃 모달, 마이페이지 구현 <br/>
+    - 회원 가입, 로그인, 로그아웃 모달, 
+    - 마이페이지 
 
 - `김세현 (팀원)` <br/>
   - GitHub: [김세현](https://github.com/tpgus) <br/>
@@ -20,9 +21,9 @@
   - Stack: JavaScript, React, CSS <br/>
   - Worklog
     - AI를 활용한 ProtoType 작성 <br/>
-    - 메인 페이지 구현
-    - footer, nav 구현
-    - 게시판 구현
+    - 메인 페이지 구현 <br/>
+    - footer, nav 구현<br/>
+    - 게시판 구현<br/>
 
 
 - `이국진 (팀장)` <br/>
