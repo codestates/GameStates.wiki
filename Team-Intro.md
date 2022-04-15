@@ -7,7 +7,7 @@
     - 회원 가입, 로그인, 로그아웃 모달, 마이페이지 구현 <br/>
 
 - `김세현 (팀원)` <br/>
-  - GitHub: [김도형](https://github.com/tpgus) <br/>
+  - GitHub: [김세현](https://github.com/tpgus) <br/>
   - Position: Back-End <br/>
   - Stack: Node.js, MySQL, Sequelize, AWS <br/>
   - Worklog
@@ -15,7 +15,7 @@
     - OAuth2.0을 활용한 소셜 로그인
 
 - `김유정 (팀원)` <br/>
-  - GitHub: [김도형](https://github.com/chboeyo) <br/>
+  - GitHub: [김유정](https://github.com/chboeyo) <br/>
   - Position: Front-End <br/>
   - Stack: JavaScript, React, CSS <br/>
   - Worklog
@@ -26,7 +26,7 @@
 
 
 - `이국진 (팀장)` <br/>
-  - GitHub: [김도형](https://github.com/cptkuk91) <br/>
+  - GitHub: [이국진](https://github.com/cptkuk91) <br/>
   - Position: Back-End <br/>
   - Stack: Node.js, MySQL, Sequelize, AWS <br/>
   - Worklog
