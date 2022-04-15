@@ -14,6 +14,7 @@
   - Worklog
     - Schema 작성 <br/>
     - OAuth2.0을 활용한 소셜 로그인 <br/>
+    - 회원 가입 인증 메일 발송 <br/>
     - Overall Back-End <br/>
 
 - `김유정 (팀원)` <br/>
