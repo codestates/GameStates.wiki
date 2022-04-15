@@ -15,7 +15,7 @@
     - OAuth2.0을 활용한 소셜 로그인
 
 - `김유정 (팀원)` <br/>
-  - GitHub: [김유정](https://github.com/chboeyo) <br/>
+  - GitHub: [김유정](https://github.com/choboeyo) <br/>
   - Position: Front-End <br/>
   - Stack: JavaScript, React, CSS <br/>
   - Worklog
