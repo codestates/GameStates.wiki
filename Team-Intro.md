@@ -2,9 +2,9 @@
 - `김도형 (팀원)` <br/>
   - GitHub: [김도형](https://github.com/kdobro92) <br/>
   - Position: Front-End <br/>
-  - Stack: JavaScript, React, CSS <br/>  
+  - Stack: JavaScript, React, SCSS <br/>  
   - Worklog
-    - 회원 가입, 로그인, 로그아웃 모달, 
+    - 회원 가입, 로그인, 로그아웃 모달
     - 마이페이지 
 
 - `김세현 (팀원)` <br/>
@@ -20,7 +20,7 @@
 - `김유정 (팀원)` <br/>
   - GitHub: [김유정](https://github.com/choboeyo) <br/>
   - Position: Front-End <br/>
-  - Stack: JavaScript, React, CSS <br/>
+  - Stack: JavaScript, React, SCSS <br/>
   - Worklog
     - AI를 활용한 ProtoType 작성 <br/>
     - 메인 페이지 구현 <br/>
