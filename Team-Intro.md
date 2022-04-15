@@ -26,7 +26,7 @@
 
 
 - `이국진 (팀장)` <br/>
-  - GitHub: [이국진](https://github.com/cptkuk91) <br/>
+  - GitHub: [이국진](https://github.com/cptkuk91) <br/>
   - Position: Back-End <br/>
   - Stack: Node.js, MySQL, Sequelize, AWS <br/>
   - Worklog
