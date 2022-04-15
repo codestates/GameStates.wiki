@@ -1,14 +1,13 @@
 ## Member
 - `김도형 (팀원)` <br/>
-  - GitHub: kdobro92 <br/>
+  - GitHub: [김도형](https://github.com/kdobro92) <br/>
   - Position: Front-End <br/>
   - Stack: JavaScript, React, CSS <br/>  
   - Worklog
-    - figma를 활용한 Wireframe 작성 <br/>
-    - Footer, 회원 가입, 로그인, 로그아웃 모달, 마이페이지 구현 <br/>
+    - 회원 가입, 로그인, 로그아웃 모달, 마이페이지 구현 <br/>
 
 - `김세현 (팀원)` <br/>
-  - GitHub: tpgus <br/>
+  - GitHub: [김도형](https://github.com/tpgus) <br/>
   - Position: Back-End <br/>
   - Stack: Node.js, MySQL, Sequelize, AWS <br/>
   - Worklog
@@ -16,15 +15,18 @@
     - OAuth2.0을 활용한 소셜 로그인
 
 - `김유정 (팀원)` <br/>
-  - GitHub: choboeyo <br/>
+  - GitHub: [김도형](https://github.com/chboeyo) <br/>
   - Position: Front-End <br/>
   - Stack: JavaScript, React, CSS <br/>
   - Worklog
     - AI를 활용한 ProtoType 작성 <br/>
     - 메인 페이지 구현
+    - footer, nav 구현
+    - 게시판 구현
+
 
 - `이국진 (팀장)` <br/>
-  - GitHub: cptkuk91 <br/>
+  - GitHub: [김도형](https://github.com/cptkuk91) <br/>
   - Position: Back-End <br/>
   - Stack: Node.js, MySQL, Sequelize, AWS <br/>
   - Worklog
