@@ -1,9 +1,6 @@
 ## Project Idea
 * Of the Gamer, By the Gamer, For the Gamer, 게임을 좋아하는 사람들이, 자신의 존재감과 의사 표현을 자유롭게 할 수 있는 커뮤니티
 
-* 동일한 아이디어로 이미 서비스되고 있는 프로덕트가 있는가? <br/>
-Yes, [Inven](https://www.inven.co.kr/) 이라는 Game Community가 존재하고 있으며, 현재 HTML, CSS, Javascript 만으로 구현된 사이트입니다.<br>
-
 * 프로젝트의 개성 또는 유사 서비스보다의 강점 <br/>
   - 부드러운 화면 전환을 통해 보다 더 나은 사용자 경험을 제공
   - Virtual Dom 
