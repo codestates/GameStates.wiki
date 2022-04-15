@@ -13,7 +13,8 @@
   - Stack: Node.js, MySQL, Sequelize, AWS <br/>
   - Worklog
     - Schema 작성 <br/>
-    - OAuth2.0을 활용한 소셜 로그인
+    - OAuth2.0을 활용한 소셜 로그인 <br/>
+    - Overall Back-End <br/>
 
 - `김유정 (팀원)` <br/>
   - GitHub: [김유정](https://github.com/choboeyo) <br/>
@@ -32,9 +33,10 @@
   - Stack: Node.js, MySQL, Sequelize, AWS <br/>
   - Worklog
     - Api 문서 작성 <br/>
-    - JWT를 활용한 자체 회원 가입
-    - 회원 가입 인증 메일 발송
-    - 유저 권한 부여
+    - JWT를 활용한 자체 회원 가입<br/>
+    - 유저 권한 부여<br/>
+    - Overall Back-End <br/>
+
 
 ***
 
