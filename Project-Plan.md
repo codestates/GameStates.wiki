@@ -1,7 +1,7 @@
 ## Project Idea
 * Of the Gamer, By the Gamer, For the Gamer, 게임을 좋아하는 사람들이, 자신의 존재감과 의사 표현을 자유롭게 할 수 있는 커뮤니티
 
-* 프로젝트의 개성 또는 유사 서비스보다의 강점 <br/>
+* 프로젝트의 개성과 강점 <br/>
   - 부드러운 화면 전환을 통해 보다 더 나은 사용자 경험을 제공
   - Virtual Dom 
   - Component 단위 작성
