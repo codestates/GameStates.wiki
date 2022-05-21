@@ -1,4 +1,4 @@
-:speech_balloon: GameStates-Project
+:speech_balloon: GameStates
 - [About](https://github.com/codestates/ganada/wiki/Home)
 - [Team](https://github.com/codestates/ganada/wiki/Project-Team-Intro)
 - [Team Rule](https://github.com/codestates/ganada/wiki/Project-Team-Rule)
