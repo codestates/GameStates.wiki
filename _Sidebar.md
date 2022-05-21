@@ -1,6 +1,6 @@
 :speech_balloon: GameStates
 - [About](https://github.com/codestates/GameStates/wiki)
-- [Team](https://github.com/codestates/ganada/wiki/Project-Team-Intro)
+- [Team](https://github.com/codestates/GameStates/wiki/Project-Team-Intro)
 - [Team Rule](https://github.com/codestates/ganada/wiki/Project-Team-Rule)
 
 :thought_balloon: Software Requirement
