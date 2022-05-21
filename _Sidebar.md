@@ -4,7 +4,7 @@
 - [Team Rule](https://github.com/codestates/ganada/wiki/Project-Team-Rule)
 
 :thought_balloon: Software Requirement
-- [Requirements](https://github.com/codestates/ganada/wiki/Project-Requirements)
+- [Requirements](https://github.com/codestates/GameStates/wiki/Project-Requirements)
 - [Wireframe](https://github.com/codestates/ganada/wiki/Project-Wireframe)
 - [DB Schema](https://github.com/codestates/GameStates/wiki/Project-DB-Schema)
 - [API Docs](https://github.com/codestates/GameStates/wiki/Project-API)
