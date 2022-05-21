@@ -1,5 +1,5 @@
 :speech_balloon: GameStates
-- [About](https://github.com/codestates/ganada/wiki/Home)
+- [About](https://github.com/codestates/GameStates/wiki)
 - [Team](https://github.com/codestates/ganada/wiki/Project-Team-Intro)
 - [Team Rule](https://github.com/codestates/ganada/wiki/Project-Team-Rule)
 
