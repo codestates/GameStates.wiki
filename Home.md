@@ -1,14 +1,16 @@
-## Jungle Nunu
+## GameStates를 소개합니다!
 > ### Of the Gamer, By the Gamer, For the Gamer
 _게임을 좋아하는 사람들이, 자신의 존재감과 의사 표현을 자유롭게 할 수 있는 커뮤니티_
 
-![스크린샷 2022-04-15 오후 3 11 25](https://user-images.githubusercontent.com/91901468/163529219-f29920af-d2bd-4f69-9760-cb953e63b743.png)
+<img width="1202" alt="스크린샷 2022-05-21 오후 2 46 11" src="https://user-images.githubusercontent.com/75208878/169637633-a87d527a-3d5f-40c1-921e-7cf6b5d6fd31.png">
 
-***
+GameStates는 "_게임을 좋아하는 사람들이 모여 자신의 존재감과 의사 표현을 자유롭게 할 수 있는 커뮤니티_" 입니다.
 
-[**GameStates 바로가기**](https://google.com, "google link")
+각자 즐기는 게임에 대한 소개, 공략 등 자유롭게 내용을 공유할 수 있는 환경을 제공하기 위해 노력합니다.
 
-***
+사용자를 위한 즐거운 공간을 만들기 위해 끊임없이 노력합니다.
+
+<br/>
 
 ### GameStates의 주요 기능을 소개합니다.
 - [x] 회원가입
